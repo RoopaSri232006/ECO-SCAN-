@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco Scan - AI Sustainability & Waste Management System</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Sidebar Navigation -->
+        <aside class="sidebar">
+            <div class="brand">
+                <i class="fa-solid fa-seedling brand-icon"></i>
+                <div class="brand-text">
+                    <h1>Eco Scan</h1>
+                    <span>AI RAG Platform</span>
+                </div>
+            </div>
+            
+            <nav class="nav-menu">
+                <button class="nav-btn active" data-tab="dashboard">
+                    <i class="fa-solid fa-chart-pie"></i>
+                    <span>Dashboard</span>
+                </button>
+                <button class="nav-btn" data-tab="scanner">
+                    <i class="fa-solid fa-camera"></i>
+                    <span>Material Scanner</span>
+                </button>
+                <button class="nav-btn" data-tab="chatbot">
+                    <i class="fa-solid fa-comments"></i>
+                    <span>RAG Chatbot</span>
+                </button>
+                <button class="nav-btn" data-tab="sdg12">
+                    <i class="fa-solid fa-globe"></i>
+                    <span>SDG 12 Hub</span>
+                </button>
+                <button class="nav-btn" data-tab="settings">
+                    <i class="fa-solid fa-gears"></i>
+                    <span>System Settings</span>
+                </button>
+            </nav>
+            
+            <div class="sidebar-footer">
+                <p>Status: <span id="api-status-badge" class="badge-demo">Demo Mode</span></p>
+                <p class="copyright">&copy; 2026 Eco Scan</p>
+            </div>
+        </aside>
+        
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="header-title">
+                    <h2 id="current-tab-title">Dashboard Overview</h2>
+                    <p id="current-tab-desc">Monitor scan activity and sustainability impact.</p>
+                </div>
+                <div class="header-actions">
+                    <button class="btn btn-secondary" id="quick-compost-btn">
+                        <i class="fa-solid fa-leaf"></i> Eco Tip
+                    </button>
+                </div>
+            </header>
+            
+            <!-- Dynamic Content Panels -->
+            <div class="content-panel active" id="tab-dashboard">
+                <!-- Top Statistics Cards -->
+                <div class="stats-grid">
+                    <div class="stat-card glass">
+                        <div class="stat-icon icon-emerald"><i class="fa-solid fa-barcode"></i></div>
+                        <div class="stat-info">
+                            <h3 id="stat-total-scans">0</h3>
+                            <p>Total Items Scanned</p>
+                        </div>
+                    </div>
+                    <div class="stat-card glass">
+                        <div class="stat-icon icon-teal"><i class="fa-solid fa-recycle"></i></div>
+                        <div class="stat-info">
+                            <h3 id="stat-recycle-rate">0%</h3>
+                            <p>Recyclability Rate</p>
+                        </div>
+                    </div>
+                    <div class="stat-card glass">
+                        <div class="stat-icon icon-blue"><i class="fa-solid fa-database"></i></div>
+                        <div class="stat-info">
+                            <h3 id="stat-rag-queries">0</h3>
+                            <p>RAG Chat Queries</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="layout-grid">
+                    <!-- Recent Scan Logs Table -->
+                    <div class="card glass span-two">
+                        <div class="card-header">
+                            <h3>Recent Scans Log</h3>
+                            <span class="card-action-text"><i class="fa-solid fa-clock-rotate-left"></i> Realtime logs</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="table-container">
+                                <table class="custom-table" id="scans-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Timestamp</th>
+                                            <th>Item Name</th>
+                                            <th>Category</th>
+                                            <th>Recyclable</th>
+                                            <th>Action</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="scans-log-body">
+                                        <!-- Will be dynamically populated -->
+                                        <tr>
+                                            <td colspan="5" class="table-placeholder">No scans logged yet. Go to Material Scanner to classify items.</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- SDG Daily Advice Box -->
+                    <div class="card glass">
+                        <div class="card-header">
+                            <h3>Circular Economy Guide</h3>
+                        </div>
+                        <div class="card-body tips-body">
+                            <div class="tip-banner">
+                                <i class="fa-solid fa-arrow-rotate-left rotate-animation"></i>
+                                <div>
+                                    <h4>The 5 R's Hierarchy</h4>
+                                    <p>Refuse, Reduce, Reuse, Recycle, Rot.</p>
+                                </div>
+                            </div>
+                            <ul class="tip-list">
+                                <li>
+                                    <span class="tip-num">1</span>
+                                    <p><strong>Refuse:</strong> Say no to plastic bags, bubble wrap, and single-use utensils.</p>
+                                </li>
+                                <li>
+                                    <span class="tip-num">2</span>
+                                    <p><strong>Reduce:</strong> Buy items with minimal packaging or buy in dry bulk bags.</p>
+                                </li>
+                                <li>
+                                    <span class="tip-num">3</span>
+                                    <p><strong>Reuse:</strong> Save containers, jars, and bags for home storage/reuse.</p>
+                                </li>
+                                <li>
+                                    <span class="tip-num">4</span>
+                                    <p><strong>Compost:</strong> Turn kitchen vegetable trimmings and coffee grinds into rich soil.</p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Scanner Panel -->
+            <div class="content-panel" id="tab-scanner">
+                <div class="scanner-layout">
+                    <!-- Image Upload Zone -->
+                    <div class="card glass upload-card">
+                        <div class="card-header">
+                            <h3>Upload Item Image</h3>
+                        </div>
+                        <div class="card-body">
+                            <form id="image-upload-form">
+                                <div class="dropzone" id="drop-zone">
+                                    <i class="fa-solid fa-cloud-arrow-up drop-icon"></i>
+                                    <p class="drop-text-primary">Drag & drop item photo here</p>
+                                    <p class="drop-text-secondary">or click to browse local files</p>
+                                    <input type="file" id="file-input" name="image" accept="image/*" style="display: none;">
+                                </div>
+                                <div id="preview-container" class="image-preview-box hidden">
+                                    <img id="image-preview" src="#" alt="Upload preview">
+                                    <button type="button" class="btn-remove-image" id="btn-clear-image"><i class="fa-solid fa-xmark"></i></button>
+                                </div>
+                                <button type="submit" class="btn btn-primary btn-block btn-scan-submit" id="btn-start-scan" disabled>
+                                    <i class="fa-solid fa-wand-magic-sparkles"></i> Classify Material
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                    
+                    <!-- Scan Results Panel -->
+                    <div class="card glass result-card">
+                        <div class="card-header">
+                            <h3>Scan Classification Output</h3>
+                            <span class="badge badge-neutral" id="scan-mode-badge">Standby</span>
+                        </div>
+                        <div class="card-body result-container">
+                            <div class="result-placeholder" id="scan-result-placeholder">
+                                <i class="fa-solid fa-qrcode placeholder-large-icon"></i>
+                                <p>Upload and scan an item to extract material details, category, recyclability, and detailed handling instructions.</p>
+                            </div>
+                            
+                            <!-- Scanner Loader -->
+                            <div class="scanner-loader hidden" id="scan-loader">
+                                <div class="eco-spinner"></div>
+                                <p>Analyzing item details with RAG grounding...</p>
+                            </div>
+                            
+                            <!-- Actual Result Card -->
+                            <div class="scan-details hidden" id="scan-details-content">
+                                <div class="detail-header">
+                                    <div class="detail-name-group">
+                                        <h4 id="res-item-name">Plastic Water Bottle</h4>
+                                        <span class="detail-category-tag" id="res-category">Plastic</span>
+                                    </div>
+                                    <div class="detail-recyclability" id="res-recyclable-box">
+                                        <i class="fa-solid fa-circle-check"></i>
+                                        <span id="res-recyclable">Yes</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="detail-section">
+                                    <h5><i class="fa-solid fa-list-check"></i> Disposal Instructions</h5>
+                                    <div class="markdown-body" id="res-instructions">
+                                        Empty the contents, rinse out residue, crush to save transport space, and put in standard curbside recycle bin.
+                                    </div>
+                                </div>
+                                
+                                <div class="detail-section img-result-container">
+                                    <h5>Uploaded Image Reference</h5>
+                                    <img id="res-image-ref" src="" alt="Analyzed image">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Chatbot Panel -->
+            <div class="content-panel" id="tab-chatbot">
+                <div class="chatbot-layout card glass">
+                    <!-- Chat Header -->
+                    <div class="chat-header">
+                        <div class="chat-bot-profile">
+                            <div class="bot-avatar"><i class="fa-solid fa-leaf"></i></div>
+                            <div class="bot-name-group">
+                                <h4>Eco Scan Assistant</h4>
+                                <p>Ask me anything about recycling, e-waste, or SDG 12</p>
+                            </div>
+                        </div>
+                        <div class="chat-options">
+                            <button class="btn btn-icon-only" id="clear-chat-btn" title="Clear Chat History"><i class="fa-solid fa-trash-can"></i></button>
+                        </div>
+                    </div>
+                    
+                    <!-- Messages Box -->
+                    <div class="chat-messages" id="chat-messages-box">
+                        <div class="message system-msg">
+                            <div class="msg-content">
+                                <p>Hi! I am your Eco Scan RAG Assistant. 🌿</p>
+                                <p>I am grounded in your local guides. Feel free to ask me questions like:</p>
+                                <ul>
+                                    <li>"What are plastic resin identification codes?"</li>
+                                    <li>"How should I recycle laptop batteries?"</li>
+                                    <li>"What are the individual targets of SDG 12?"</li>
+                                    <li>"Why can't I recycle greasy pizza boxes?"</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Chat Input -->
+                    <div class="chat-input-container">
+                        <form id="chat-form">
+                            <input type="text" id="chat-input-text" autocomplete="off" placeholder="Type your sustainability question here...">
+                            <button type="submit" id="chat-submit-btn"><i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- SDG 12 Hub Panel -->
+            <div class="content-panel" id="tab-sdg12">
+                <div class="sdg-grid">
+                    <div class="card glass sdg-banner-card">
+                        <div class="sdg-banner-content">
+                            <div class="sdg-icon">12</div>
+                            <div class="sdg-text">
+                                <h3>Responsible Consumption & Production</h3>
+                                <p>UN Sustainable Development Goal 12 is aimed at ensuring sustainable consumption and production patterns, reducing footprints, Halving food waste, and establishing chemical waste safety.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card glass">
+                        <div class="card-header">
+                            <h3>Key SDG 12 Targets</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="sdg-targets-list">
+                                <div class="target-item">
+                                    <div class="target-badge">12.2</div>
+                                    <div class="target-desc">
+                                        <h4>Sustainable Management of Resources</h4>
+                                        <p>By 2030, achieve the sustainable management and efficient use of natural resources.</p>
+                                    </div>
+                                </div>
+                                <div class="target-item">
+                                    <div class="target-badge">12.3</div>
+                                    <div class="target-desc">
+                                        <h4>Halve Global Food Waste</h4>
+                                        <p>By 2030, halve per capita global food waste at the retail and consumer levels.</p>
+                                    </div>
+                                </div>
+                                <div class="target-item">
+                                    <div class="target-badge">12.4</div>
+                                    <div class="target-desc">
+                                        <h4>Responsible Chemical Management</h4>
+                                        <p>Environmentally sound management of chemicals and all wastes throughout their life cycle.</p>
+                                    </div>
+                                </div>
+                                <div class="target-item">
+                                    <div class="target-badge">12.5</div>
+                                    <div class="target-desc">
+                                        <h4>Substantially Reduce Waste Generation</h4>
+                                        <p>By 2030, substantially reduce waste generation through prevention, reduction, recycling and reuse.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card glass">
+                        <div class="card-header">
+                            <h3>Eco Scan Solutions</h3>
+                        </div>
+                        <div class="card-body solutions-body">
+                            <div class="solution-card">
+                                <i class="fa-solid fa-magnifying-glass-chart"></i>
+                                <div>
+                                    <h4>Instant Verification</h4>
+                                    <p>Identifies plastics, metals, and electronics so consumers avoid trash bin mistakes.</p>
+                                </div>
+                            </div>
+                            <div class="solution-card">
+                                <i class="fa-solid fa-brain"></i>
+                                <div>
+                                    <h4>RAG Grounding</h4>
+                                    <p>Leverages local recycling guides directly to provide municipal-level compliance details.</p>
+                                </div>
+                            </div>
+                            <div class="solution-card">
+                                <i class="fa-solid fa-list-check"></i>
+                                <div>
+                                    <h4>Behavioral Tracking</h4>
+                                    <p>Maintains history logging to keep consumers accountable and motivated.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Settings Panel -->
+            <div class="content-panel" id="tab-settings">
+                <div class="layout-grid">
+                    <div class="card glass span-two">
+                        <div class="card-header">
+                            <h3>RAG Vector Database Management</h3>
+                        </div>
+                        <div class="card-body">
+                            <div class="settings-desc">
+                                <p>To load the text documents inside `knowledge_base/` (recycling_guide.txt, ewaste.txt, sdg12.txt) into the Chroma Vector Database, click the rebuild database button below. This will chunk, embed, and compile files into vectors inside `/static/vector_db`.</p>
+                            </div>
+                            
+                            <div class="db-status-bar" id="db-status-bar-box">
+                                <div class="status-indicator">
+                                    <span class="status-dot green"></span>
+                                    <p id="db-status-text">Vector database directory exists and is ready.</p>
+                                </div>
+                            </div>
+                            
+                            <div class="action-bar">
+                                <button class="btn btn-primary" id="btn-rebuild-db">
+                                    <i class="fa-solid fa-database"></i> Rebuild Vector Database (RAG)
+                                </button>
+                                <span class="spinner-inline hidden" id="rebuild-db-spinner"><i class="fa-solid fa-spinner fa-spin"></i> Rebuilding index...</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card glass">
+                        <div class="card-header">
+                            <h3>API Key Configuration Reference</h3>
+                        </div>
+                        <div class="card-body config-body">
+                            <p>Eco Scan queries are handled as follows:</p>
+                            <ul class="config-rules">
+                                <li>If <code>GROQ_API_KEY</code> is set, chat matches use <strong>Llama-3.3-70b</strong>.</li>
+                                <li>If <code>GEMINI_API_KEY</code> is set, scanner uses <strong>Gemini-1.5-flash</strong> for visual material detection.</li>
+                                <li>If both are empty, the app runs in local <strong>Demonstration Mode</strong> showing local text files.</li>
+                            </ul>
+                            <div class="alert alert-info">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <span>Modify the <code>.env</code> file in the project folder to update keys.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <!-- Custom Scripts -->
+    <script src="/static/script.js"></script>
+</body>
+</html>

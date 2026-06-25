@@ -1,0 +1,28 @@
+=== ECO SCAN: ELECTRONIC WASTE (E-WASTE) DISPOSAL GUIDE ===
+
+Electronic waste (e-waste) is the fastest-growing waste stream globally. It contains both hazardous materials (like lead, mercury, and cadmium) and valuable resources (like gold, silver, copper, and rare-earth elements). Dumping e-waste in general trash bins is highly harmful and often illegal.
+
+1. CLASSIFICATION OF E-WASTE
+- Small IT and Telecommunication Equipment: Mobile phones, tablets, routers, GPS devices, laptops, keyboards, mice, external hard drives.
+- Small Household Appliances: Microwaves, kettles, toasters, vacuum cleaners, electric shavers, hair dryers.
+- Large Appliances: Refrigerators, washing machines, air conditioners, heaters.
+- Screens and Monitors: Televisions, computer monitors, laptops with LCD/LED displays.
+- Consumer Electronics: Cameras, radios, DVD players, gaming consoles, speakers.
+- Lighting Equipment: Fluorescent lamps, LED bulbs, CFL tubes (mercury-containing tubes require careful handling).
+
+2. BATTERIES
+Batteries are chemical devices that contain heavy metals. They should never go into regular trash bins, as they can cause landfill fires and leak toxins.
+- Single-use batteries (Alkaline AA, AAA, C, D, 9V): Take to local collection bins in supermarkets, library lobbies, or electronic retailers.
+- Rechargeable batteries (Lithium-ion, NiMH, NiCd): Highly volatile if damaged. Insulate the terminals with electrical tape before drop-off to prevent short circuits.
+- Lead-acid batteries (Car/UPS batteries): Return to the seller/dealer (often eligible for a trade-in discount) or drop at a certified auto salvage yard.
+
+3. DISPOSAL STEPS FOR CONSUMERS
+- Backup and Wipe Data: Before disposing of computers, laptops, tablets, or smartphones, perform a factory reset and securely delete personal files. Remove SIM and memory cards.
+- Intact Cabinets: Do not break screens or open battery compartments, as this releases toxic gases or heavy metals like lead.
+- Cables and Chargers: Store old cables, chargers, and power bricks separately. The copper wires inside are highly valuable and easily recyclable.
+- Donating vs. Recycling: If the device is still functional, donate it to charities, schools, or refurbishing programs. E-waste recycling should be a last resort.
+
+4. E-WASTE DROP-OFF AND RECYCLING CHANNELS
+- Retailer Take-Back Programs: Major electronics retailers (like Best Buy, Apple, Samsung, Dell) offer free recycling for old electronics regardless of where they were purchased.
+- Manufacturer Recycling Mail-In: Many hardware manufacturers provide prepaid shipping labels to mail back old gadgets for recycling.
+- Authorized E-waste Collectors: Always ensure the recycling facility is certified (e.g., e-Stewards or R2 standards) to guarantee the waste is processed ethically without being exported to developing countries where it is processed unsafely.

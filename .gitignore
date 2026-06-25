@@ -1,0 +1,14 @@
+venv/
+.env
+__pycache__/
+*.log
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+# Local databases and vector stores
+*.db
+*.sqlite3
+static/vector_db/
+static/uploads/

@@ -1,0 +1,54 @@
+=== ECO SCAN: COMPREHENSIVE RECYCLING GUIDE ===
+
+Waste segregation and proper recycling are essential to reducing landfill volumes and advancing a circular economy. Below are instructions for sorting and disposing of common materials.
+
+1. PLASTICS
+Plastics are classified by resin identification codes (1 to 7). Always check the bottom of the container for a number inside a triangle.
+- PET or PETE (Code 1 - Polyethylene Terephthalate):
+  - Common items: Water bottles, soda bottles, salad dressing bottles, peanut butter jars.
+  - Recyclability: Highly recyclable. Accepted by almost all curbside recycling programs.
+  - Instructions: Empty all liquid, rinse, and crush. You can keep the cap on if it is screwed on tight.
+- HDPE (Code 2 - High-Density Polyethylene):
+  - Common items: Milk jugs, shampoo bottles, laundry detergent bottles, juice jugs.
+  - Recyclability: Highly recyclable. Widely accepted.
+  - Instructions: Rinse thoroughly, drain, and compress.
+- PVC or V (Code 3 - Polyvinyl Chloride):
+  - Common items: Pipes, vinyl siding, blister packaging, some detergent bottles.
+  - Recyclability: Rarely recycled curbside. Can release toxic chemicals if incinerated.
+  - Instructions: Do NOT place in curbside recycling. Take to specialized collection centers or municipal waste drop-offs.
+- LDPE (Code 4 - Low-Density Polyethylene):
+  - Common items: Plastic grocery bags, bubble wrap, sandwich bags, squeezable bottles.
+  - Recyclability: Not accepted in standard curbside bins because they clog sorting machinery.
+  - Instructions: Clean and take to designated store drop-off collection boxes (often found outside supermarkets).
+- PP (Code 5 - Polypropylene):
+  - Common items: Yogurt cups, margarine tubs, medicine bottles, bottle caps, plastic straws.
+  - Recyclability: Increasingly accepted in municipal recycling bins.
+  - Instructions: Rinse to remove food residue. Check with your local program.
+- PS (Code 6 - Polystyrene / Styrofoam):
+  - Common items: Disposable cups, take-out containers, packing peanuts, egg cartons.
+  - Recyclability: Extremely difficult to recycle. Generally rejected curbside.
+  - Instructions: Avoid if possible. Dispose in general waste or take to special facilities that process Styrofoam.
+- OTHER (Code 7 - Polycarbonate, BPA, Acrylic, Mixed Plastics):
+  - Common items: Baby bottles, sunglasses, nylon, compact discs, composite plastics.
+  - Recyclability: Almost never recycled.
+  - Instructions: Throw in landfill/general waste.
+
+2. PAPER AND CARDBOARD
+- Accepted items: Corrugated cardboard boxes, newspapers, magazines, mail, office paper, cereal boxes.
+- Non-accepted items: Pizza boxes soaked in grease, wax-coated cardboard, paper towels, tissues, paper cups with plastic linings.
+- Instructions: Flatten all boxes to save space. Keep paper dry; wet paper fibers break down and cannot be processed. Remove plastic wrap and sticky tape if possible.
+
+3. GLASS
+- Accepted items: Clear, brown, and green glass bottles and jars.
+- Non-accepted items: Lightbulbs, drinking glasses, window glass, mirrors, ceramics, Pyrex glassware (these melt at different temperatures and contaminate batches).
+- Instructions: Rinse food residue. Metal lids can be recycled separately. Labels can be left on.
+
+4. METALS
+- Accepted items: Aluminium cans, steel and tin food cans, baking trays, foil (rolled into a ball of at least 2 inches diameter).
+- Non-accepted items: Aerosol cans (unless empty), paint cans, scrap metal, wire hangers.
+- Instructions: Rinse food residue. Do not crush cans if local sorting machines require them to remain three-dimensional.
+
+5. ORGANICS AND COMPOSTING
+- Compostable: Fruit and vegetable scraps, coffee grounds, eggshells, tea bags, grass clippings, leaves, shredded paper.
+- Avoid in home compost: Meat, dairy, fats/oils, pet waste, diseased plants (these attract pests and create odor issues).
+- Instructions: Maintain a balance of green (nitrogen-rich food scraps) and brown (carbon-rich dried leaves/paper) materials.
